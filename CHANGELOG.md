@@ -1,5 +1,9 @@
 # Changes
 
+## Working paper 1.1 (22 December 2026)
+
+- Adds a declaration of generative AI use. The results and the software are unchanged.
+
 ## 0.5.0 (22 December 2026)
 
 First public release, with matching Stata, R and Python versions and version 1.0 of the working paper.
