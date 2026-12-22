@@ -10,7 +10,7 @@
 
 There are three versions, for **Stata**, **R** and **Python**. They give the same numbers.
 
-**Read the paper:** [Which covariates account for the change?](paper/Henderson_2026_glmdecomp_v1.1.pdf) (version 1.1, 22 December 2026) and its [online appendix](paper/Henderson_2026_glmdecomp_v1.1_appendix.pdf).
+**Read the paper:** [Which covariates account for the change?](paper/Henderson_2026_glmdecomp_v1.1.pdf) (version 1.1, 22 December 2026) and its [online appendix](paper/Henderson_2026_glmdecomp_v1.1_appendix.pdf). Also on [SSRN](https://ssrn.com/abstract=7853838).
 
 ## Install
 
@@ -109,7 +109,7 @@ Switching all the groups off gives back the base model, so the contributions add
 
 ## Cite
 
-> Henderson, A. (2026). Which covariates account for the change? An exact, order-invariant decomposition of coefficient change in Poisson and other generalized linear models. Working paper, version 1.1 (22 December 2026), University of Otago.
+> Henderson, A. (2026). Which covariates account for the change? An exact, order-invariant decomposition of coefficient change in Poisson and other generalized linear models. Working paper, version 1.1 (22 December 2026), University of Otago. https://ssrn.com/abstract=7853838
 
 GitHub's "Cite this repository" button gives this in BibTeX.
 
