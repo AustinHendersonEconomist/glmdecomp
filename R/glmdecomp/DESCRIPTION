@@ -1,0 +1,22 @@
+Package: glmdecomp
+Type: Package
+Title: Exact, Order-Invariant Decomposition of Coefficient Change in Generalized Linear Models
+Version: 0.5.0
+Authors@R: person("Austin", "Henderson", role = c("aut", "cre"), email = "austin.henderson@otago.ac.nz")
+Description: When groups of controls are added to a regression, the coefficient
+    of interest moves. This package splits that movement into one contribution
+    per group. For least squares it gives the decomposition of Gelbach (2016)
+    <doi:10.1086/683668>. For Poisson (including Poisson pseudo-maximum
+    likelihood) and logit models it gives the Shapley value of the omission
+    game: groups are switched off one at a time from the full model, with the
+    other groups held at their full-model coefficients. Contributions sum
+    exactly to the change, do not depend on the order of the groups or on how
+    covariates are coded, and come with robust, clustered (one- or two-way)
+    and survey-linearisation standard errors. Uses base R only.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0)
+Imports: stats
+LazyData: true
+URL: https://github.com/AustinHendersonEconomist/glmdecomp
+BugReports: https://github.com/AustinHendersonEconomist/glmdecomp/issues

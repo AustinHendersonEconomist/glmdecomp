@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use glmdecomp, please cite the paper."
+title: "glmdecomp: exact, order-invariant decomposition of coefficient change"
+type: software
+version: 0.5.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/AustinHendersonEconomist/glmdecomp"
+authors:
+  - family-names: Henderson
+    given-names: Austin
+    affiliation: "University of Otago"
+preferred-citation:
+  type: unpublished
+  title: "Which covariates account for the change? An exact, order-invariant decomposition of coefficient change in Poisson and other generalized linear models"
+  year: 2026
+  month: 12
+  notes: "Working paper, version 1.0 (22 December 2026), University of Otago"
+  authors:
+    - family-names: Henderson
+      given-names: Austin
+      affiliation: "University of Otago"

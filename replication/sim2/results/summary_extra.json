@@ -1,0 +1,179 @@
+{
+ "bin15_1000": {
+  "reps": 1000,
+  "secs_median": 0.05999999865889549,
+  "max_check": 1.5698553568199713e-13,
+  "capped": 0.0006080000312067568,
+  "secs_mc_median": null
+ },
+ "bin15_5000": {
+  "reps": 1000,
+  "secs_median": 0.2854999899864197,
+  "max_check": 7.549516567451064e-15,
+  "capped": 0.0006103999330662191,
+  "secs_mc_median": null
+ },
+ "common_1000": {
+  "reps": 1000,
+  "secs_median": 0.028999999165534973,
+  "max_check": 1.1102230246251565e-15,
+  "capped": 0.12372100353240967,
+  "secs_mc_median": null
+ },
+ "common_5000": {
+  "reps": 1000,
+  "secs_median": 0.08699999749660492,
+  "max_check": 2.1094237467877974e-15,
+  "capped": 0.12374119460582733,
+  "secs_mc_median": null
+ },
+ "count_1000": {
+  "reps": 1000,
+  "secs_median": 0.05700000002980232,
+  "max_check": 1.3383738561856262e-13,
+  "capped": 0.0,
+  "secs_mc_median": null
+ },
+ "count_5000": {
+  "reps": 1000,
+  "secs_median": 0.281499981880188,
+  "max_check": 4.3298697960381105e-15,
+  "capped": 0.0,
+  "secs_mc_median": null
+ },
+ "strong_1000": {
+  "reps": 1000,
+  "secs_median": 0.06400000303983688,
+  "max_check": 1.2612133559741778e-13,
+  "capped": 0.0,
+  "secs_mc_median": null
+ },
+ "strong_5000": {
+  "reps": 1000,
+  "secs_median": 0.27549999952316284,
+  "max_check": 1.2811973704174306e-13,
+  "capped": 0.0,
+  "secs_mc_median": null
+ },
+ "logit_1000": {
+  "reps": 1000,
+  "secs_median": 0.0729999989271164,
+  "max_check": 2.5057733665789783e-13,
+  "capped": 0.0,
+  "secs_mc_median": null
+ },
+ "logit_5000": {
+  "reps": 1000,
+  "secs_median": 0.3160000145435333,
+  "max_check": 2.4646951146678475e-13,
+  "capped": 0.0,
+  "secs_mc_median": null
+ },
+ "rare_2000": {
+  "reps": 1000,
+  "secs_median": 0.1080000028014183,
+  "max_check": 2.6756374893466273e-13,
+  "capped": 0.0,
+  "secs_mc_median": null
+ },
+ "smalln_300": {
+  "reps": 1000,
+  "secs_median": 0.01600000075995922,
+  "max_check": 2.0872192862952943e-13,
+  "capped": 0.0006433333037421107,
+  "secs_mc_median": null
+ },
+ "confound_2000": {
+  "reps": 1000,
+  "secs_median": 0.05400000140070915,
+  "max_check": 1.8851586958135158e-13,
+  "capped": 0.0004895000020042062,
+  "secs_mc_median": null
+ },
+ "mediate_2000": {
+  "reps": 1000,
+  "secs_median": 0.06499999761581421,
+  "max_check": 1.7763568394002505e-13,
+  "capped": 0.00043050001841038465,
+  "secs_mc_median": null
+ },
+ "ordered_2000": {
+  "reps": 1000,
+  "secs_median": 0.08699999749660492,
+  "max_check": 1.815214645262131e-13,
+  "capped": 1.1000000085914508e-05,
+  "secs_mc_median": null
+ },
+ "heavy_2000": {
+  "reps": 1000,
+  "secs_median": 0.14000000059604645,
+  "max_check": 4.787281682183675e-13,
+  "capped": 0.0,
+  "secs_mc_median": null
+ },
+ "many_2000": {
+  "reps": 200,
+  "secs_median": 4.203000068664551,
+  "max_check": 2.6645352591003757e-15,
+  "capped": 0.0,
+  "secs_mc_median": 1.069000005722046
+ },
+ "cluster_2000": {
+  "reps": 1000,
+  "secs_median": 0.03700000047683716,
+  "max_check": 5.10702591327572e-15,
+  "capped": 0.004589499905705452,
+  "secs_mc_median": null
+ },
+ "survey_2000": {
+  "reps": 1000,
+  "secs_median": 0.03999999910593033,
+  "max_check": 1.3322676295501878e-15,
+  "capped": 0.003084000200033188,
+  "secs_mc_median": null
+ },
+ "basecont_2000": {
+  "reps": 1000,
+  "secs_median": 0.035999998450279236,
+  "max_check": 8.881784197001252e-16,
+  "capped": 0.03616200014948845,
+  "secs_mc_median": null
+ },
+ "svyboot": {
+  "change": {
+   "lin": 0.94,
+   "boot": 0.81,
+   "reps": 200,
+   "lin_width": 0.2278119544996058,
+   "boot_width": 0.15787940971553327
+  },
+  "g1": {
+   "lin": 0.93,
+   "boot": 0.79,
+   "reps": 200,
+   "lin_width": 0.17947344783294888,
+   "boot_width": 0.1262779082171619
+  },
+  "g2": {
+   "lin": 0.905,
+   "boot": 0.775,
+   "reps": 200,
+   "lin_width": 0.11024278080672241,
+   "boot_width": 0.07731828661635518
+  },
+  "g3": {
+   "lin": 0.935,
+   "boot": 0.815,
+   "reps": 200,
+   "lin_width": 0.08082800543392153,
+   "boot_width": 0.0572949864470138
+  },
+  "g4": {
+   "lin": 0.965,
+   "boot": 0.85,
+   "reps": 200,
+   "lin_width": 0.08094652515014034,
+   "boot_width": 0.05681608169869264
+  }
+ }
+}

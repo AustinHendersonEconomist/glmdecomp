@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glmdecomp"
+version = "0.5.0"
+description = "Exact, order-invariant decomposition of coefficient change in Poisson, logit and least-squares regressions (Gelbach decomposition for GLMs)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Austin Henderson", email = "austin.henderson@otago.ac.nz" }]
+license = { text = "MIT" }
+dependencies = ["numpy>=1.22", "pandas>=1.4", "scipy>=1.8"]
+keywords = ["Gelbach decomposition", "Shapley value", "Poisson pseudo-maximum likelihood", "PPML", "coefficient stability", "prevalence ratio", "econometrics"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+glmdecomp = ["data/*.csv"]

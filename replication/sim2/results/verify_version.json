@@ -1,0 +1,82 @@
+{
+ "bin15_1000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "bin15_5000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "cluster_2000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "common_1000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "common_5000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "confound_2000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "count_1000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "heavy_2000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "logit_1000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "many_2000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "mediate_2000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "ordered_2000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "rare_2000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "smalln_300": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "strong_5000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ },
+ "survey_2000": {
+  "reps": 20,
+  "max_abs_diff": 0.0,
+  "worst": "change"
+ }
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+*.Rcheck/
+*.log
+# application data are downloaded, not redistributed
+validation/docvis.csv
+validation/nhanes.csv
+validation/gravity.csv
+replication/applications/*.dta
+replication/applications/*.zip
+replication/applications/*.xls
+replication/applications/Log of Gravity.do
+replication/paper/latex/

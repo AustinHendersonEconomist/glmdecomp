@@ -1,0 +1,4 @@
+v 3
+d glmdecomp: which added controls account for the change in a coefficient?
+d Austin Henderson, University of Otago
+p glmdecomp Exact, order-invariant decomposition of coefficient change (Poisson/PPML, logit, OLS)

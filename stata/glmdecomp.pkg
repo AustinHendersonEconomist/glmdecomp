@@ -1,0 +1,13 @@
+v 3
+d glmdecomp. Exact, order-invariant decomposition of coefficient change
+d
+d Splits the movement of a coefficient between a base and a full regression
+d into one contribution per group of added controls, with standard errors.
+d Poisson (including PPML), logit and least squares (Gelbach 2016).
+d
+d Requires: Stata version 14
+d Author: Austin Henderson, University of Otago, austin.henderson@otago.ac.nz
+d Distribution-Date: 20261222
+f glmdecomp.ado
+f glmdecomp.sthlp
+F icecream.dta
